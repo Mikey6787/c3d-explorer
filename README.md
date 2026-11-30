@@ -10,7 +10,7 @@
 
 **C3D Explorer** is a high-performance, open-source biomechanics and motion capture workstation designed for researchers, clinicians, and movement scientists. Built with **Python 3**, **Qt6 / PySide6**, **PyQtGraph**, and **ezc3d**, it offers an intuitive, fast, and modern desktop environment for 3D marker animation, multi-channel analog & force plate signal inspection, event detection, marker trajectory filtering, OpenSim export, and standard `.c3d` file manipulation without relying on heavy proprietary software.
 
-> 📖 **Documentation:** Read the **[Full Visual User Guide (with Annotated Screenshots)](docs/USER_GUIDE.md)** or open [`docs/USER_MANUAL.html`](docs/USER_MANUAL.html) locally in any browser (print-ready to PDF).
+> 📖 **Documentation:** Read the **[Full Visual User Guide](docs/USER_GUIDE.md)** or open [`docs/USER_MANUAL.html`](docs/USER_MANUAL.html) locally in any browser (print-ready to PDF).
 
 ---
 
